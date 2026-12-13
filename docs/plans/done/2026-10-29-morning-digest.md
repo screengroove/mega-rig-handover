@@ -1,8 +1,9 @@
 ---
 plan: morning-digest
-status: ready
+status: done
 owner: rook
 opened: 2026-10-29
+closed: 2026-12-13
 ---
 
 # Morning digest
@@ -77,3 +78,14 @@ page again with `LANE_MARKER` unset (the banner reads "no marker set") and uploa
 link. Move this plan to `docs/plans/done/` with its issue list.
 
 Done when: the preview link no longer shows the lane marker.
+
+## Issues
+
+- [#1 Digest contract](https://github.com/screengroove/mega-rig-handover/issues/1)
+- [#2 Read a night](https://github.com/screengroove/mega-rig-handover/issues/2)
+- [#3 Digest page](https://github.com/screengroove/mega-rig-handover/issues/3)
+- [#4 JSON route](https://github.com/screengroove/mega-rig-handover/issues/4)
+- [#5 Status-board links](https://github.com/screengroove/mega-rig-handover/issues/5)
+- [#6 Route tests](https://github.com/screengroove/mega-rig-handover/issues/6)
+- [#7 Review preview](https://github.com/screengroove/mega-rig-handover/issues/7)
+- [#8 Cleanup](https://github.com/screengroove/mega-rig-handover/issues/8)
